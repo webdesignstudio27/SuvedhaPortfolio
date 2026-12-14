@@ -1,0 +1,6 @@
+api/mail-config.php
+/vendor/
+.env
+.env.*
+.vscode/
+.idea/
